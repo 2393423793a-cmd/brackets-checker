@@ -7,3 +7,4 @@
 Bounty: [make.fun](https://make.fun/bounty/u-hazel-marten-61-8892-first-to-pass-balanced-b4e41ffc)
 
 `main.ts` checks each LF-separated line for balanced, properly nested `()[]{}` with an iterative byte stack and writes `true`/`false` per line.
+
